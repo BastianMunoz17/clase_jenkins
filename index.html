@@ -1,0 +1,57 @@
+Prueba de Acceso
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba de Ejecución</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #f0f2f5;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>¡HTML funcionando!</h1>
+        <p>Si ves esto, la estructura y el CSS se cargaron correctamente.</p>
+        <button onclick="saludar()">Haz clic aquí</button>
+        <p id="mensaje"></p>
+    </div>
+
+    <script>
+        function saludar() {
+            document.getElementById("mensaje").innerText = "¡JavaScript también funciona correctamente! 🎉";
+        }
+    </script>
+
+</body>
+</html>
